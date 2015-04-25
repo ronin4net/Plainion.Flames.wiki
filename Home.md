@@ -5,8 +5,8 @@ It supports string based semantic application traces (you just need to implement
 You can then navigate and filter the flames e.g. for gaining a deep understanding of the control flow or for gaining an overview for further detailed performance investigations.
 
 
-![](/Screenshots/Flames.Overview.png)
+![](/wiki/Screenshots/Flames.Overview.png)
 
-![](/Screenshots/Flames.Filter.png)
+![](/wiki/Screenshots/Flames.Filter.png)
 
 
