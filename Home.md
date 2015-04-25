@@ -1,4 +1,4 @@
-Plainion.Flames visualizes the control flow of processes and threads in similar way as a [url:FlameGraph|http://www.brendangregg.com/FlameGraphs/cpuflamegraphs.html].
+Plainion.Flames visualizes the control flow of processes and threads in similar way as a [FlameGraph](http://www.brendangregg.com/FlameGraphs/cpuflamegraphs.html).
 
 It supports string based semantic application traces (you just need to implement a simple line based parser) and ETW traces (CPU sampling and CSwitch events).
 
